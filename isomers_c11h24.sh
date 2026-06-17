@@ -20,14 +20,14 @@ export PATH=$CUDA_HOME/bin:$PATH
 export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH
 
 # 設置 Conda 環境
-source /home/luketou/miniconda3/bin/activate agent_predictor
+source /home/LYC/miniconda3/bin/activate agent_predictor
 
 # 確保使用正確的系統庫版本（避免 GLIBCXX 不兼容問題）
 export LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH
 
 
 # 設定工作目錄
-cd /home/luketou/LLM_AI_agent/Agent_predictor/GA_LLM_langchain
+cd /home/LYC/project/2026_NSTC/GA_LLM_langchain
 
 # 匯入 .env 中的環境變數（包含 API 金鑰）
 if [ -f .env ]; then
